@@ -1,5 +1,3 @@
-# BACKUP-CAPSTONE
-
 <a name="top"></a>
 
 <h1 align="center" style="color:#2e8b57;">🌾 CAPSTONE PROJECT KELOMPOK 11 🌾</h1>
@@ -25,7 +23,8 @@
 | **NIM:** 2309116009 <br> **Kelas:** Sistem Informasi A '24 <br> [![Camel](https://img.shields.io/badge/-Camel-FFFFFF?logo=github&logoColor=black)](https://github.com/naylacamelia) &nbsp; &nbsp; | **NIM:** 2309116086 <br> **Kelas:** Sistem Informasi C '24 <br> [![Naya](https://img.shields.io/badge/-Naya-FFFFFF?logo=github&logoColor=black)](https://github.com/innayaara) &nbsp; &nbsp; | **NIM:** 2309116101 <br> **Kelas:** Sistem Informasi C '24 <br> [![Nanda](https://img.shields.io/badge/-Nanda-FFFFFF?logo=github&logoColor=black)](https://github.com/Nunanad) &nbsp; &nbsp; | **NIM:** 2309116102 <br> **Kelas:** Sistem Informasi C '24 <br> [![Lutpi](https://img.shields.io/badge/-Lutpi-FFFFFF?logo=github&logoColor=black)](https://github.com/LuthfiDffa) &nbsp; &nbsp; |
 
 ## 🌾 Nama Program
-**AgriChain** adalah Sistem informasi berbasis Java untuk menghubungkan petani dan distributor dalam mengelola hasil panen, melakukan permintaan distribusi, dan memantau status pengiriman produk secara efisien.
+**AgriChain** AgriChain merupakan sebuah sistem informasi pertanian yang berfungsi sebagai wadah digital khusus hasil panen padi. Platform ini mempertemukan petani dan distributor dalam satu sistem terpadu di mana petani dapat mencatat dan menawarkan hasil panennya secara langsung, sementara distributor dapat melakukan permintaan dan pemesanan sesuai kebutuhan. 
+
 
 ## 📝 Deskripsi Program
 Aplikasi **AgriChain** adalah sistem informasi berbasis Java yang dirancang untuk membantu proses distribusi hasil panen antara petani dan distributor secara digital dan terintegrasi yang dikelola oleh admin. Tujuan utama aplikasi ini adalah untuk menciptakan rantai pasok pertanian yang lebih efisien, transparan, dan mudah digunakan oleh semua pihak yang terlibat dalam ekosistem pertanian lokal.  
@@ -50,8 +49,8 @@ AgriChain hadir untuk mempermudah komunikasi dan transaksi antara petani dan dis
 ---
 
 ### 👥 3. Peran Utama dalam Sistem  
-- **Petani**: Menginput hasil panen, memperbarui data lahan, dan menerima permintaan dari distributor.  
-- **Distributor**: Melihat data hasil panen petani, membuat permintaan, dan memantau status pengiriman.  
+- **Petani**: Menginput hasil panen dan menerima permintaan pesanan dari distributor.  
+- **Distributor**: Melihat data hasil panen petani dan membuat permintaan.  
 - **Admin**: Mengelola data petani dan distributor serta memastikan sistem berjalan dengan baik.  
 
 ## 📈 Use Case Diagram
@@ -104,7 +103,7 @@ Admin memiliki kontrol penuh terhadap sistem dan pengguna dalam aplikasi AgriCha
   Admin dapat menambah, mengedit, dan menghapus data distributor, termasuk nama, nomor telepon, status, dan tanggal registrasi.  
 
 - **Kelola Akun Petani**  
-  Admin bisa memantau data petani, hasil panen, serta aktivitas yang dilakukan di sistem.  
+  Admin bisa menambah, mengedit, dan menghapus data petani, termasuk nama, nomor telepon dan status sekaligus memantau hasil panen, serta aktivitas yang dilakukan di sistem.  
 
 - **Pantau Permintaan Hasil Panen**  
   Admin dapat melihat daftar permintaan yang dilakukan oleh distributor kepada petani dan memastikan transaksi berjalan lancar.  
@@ -121,7 +120,7 @@ Admin memiliki kontrol penuh terhadap sistem dan pengguna dalam aplikasi AgriCha
 - **Input Data Hasil Panen**  
   Petani dapat menambahkan data hasil panen seperti luas lahan, nama sawah, dan lokasi.  
 - **Melihat dan Mengelola Permintaan**  
-  Petani dapat melihat daftar permintaan dari distributor dan memperbarui statusnya.  
+  Petani dapat melihat daftar permintaan dari distributor dan menerima permintaan tersebut.  
 - **Dashboard Petani**  
   Menampilkan informasi panen dan permintaan dalam satu tampilan yang mudah dipahami.  
 
